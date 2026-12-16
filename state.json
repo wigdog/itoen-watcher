@@ -10,7 +10,7 @@
     "hotel": "伊東園ホテル別館",
     "date": "2026-07-25",
     "available": true,
-    "raw_mark": "△",
+    "raw_mark": "○",
     "screenshot": "/home/runner/work/itoen-watcher/itoen-watcher/screenshots/伊東園ホテル別館_2026-07-25.png"
   },
   "伊東園ホテル松川館_2026-07-25": {
@@ -83,7 +83,7 @@
     47.14846897499999,
     117.08389662500001
   ],
-  "_last_heartbeat": "2026-12-16T06:35:00.609268",
+  "_last_heartbeat": "2026-12-16T17:58:57.993439",
   "伊東園ホテル熱川_2026-07-25": {
     "hotel": "伊東園ホテル熱川",
     "date": "2026-07-25",
